@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Send to Rakazo",
+  "version": "1.0.0",
+  "description": "Right-click a YouTube video or link and send it to your Rakazo bot for a summary.",
+  "permissions": ["contextMenus", "storage", "notifications", "tabs"],
+  "host_permissions": ["https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "options_page": "options.html",
+  "action": {
+    "default_title": "Send this page to Rakazo"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

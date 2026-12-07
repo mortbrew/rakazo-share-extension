@@ -1,0 +1,12 @@
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Packaged builds and zips
+*.zip
+*.crx
+*.pem
+
+# Local notes
+NOTES.md

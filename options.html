@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Send to Rakazo — settings</title>
+  <style>
+    body { font: 14px/1.5 system-ui, sans-serif; margin: 24px; max-width: 620px; }
+    h1 { font-size: 18px; }
+    label { display: block; margin-top: 16px; font-weight: 600; }
+    input { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; font: inherit; }
+    button { margin-top: 20px; padding: 8px 16px; font: inherit; cursor: pointer; }
+    p.hint { color: #555; }
+    code { background: #f2f2f2; padding: 1px 4px; border-radius: 3px; }
+    #status { margin-top: 16px; font-weight: 600; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <h1>Send to Rakazo</h1>
+  <p class="hint">
+    In Rakazo, open Video Summarizer's chat → <strong>Routines</strong> →
+    <strong>Summarize a shared link</strong> → its <strong>Webhook</strong> trigger.
+    Copy the <strong>URL</strong> and the <strong>key</strong> it shows (click the eye to reveal it)
+    into the two fields below.
+  </p>
+  <p class="hint">
+    The extension sends the key as <code>Authorization: Bearer &lt;key&gt;</code>, exactly as that
+    card shows it, and signs the request as well. A 401 means the key here doesn't match the
+    routine's key.
+  </p>
+
+  <label for="url">Webhook URL</label>
+  <input id="url" type="url" placeholder="https://rakazo.meimihiomnia.net/api/v1/bots/.../webhook" autocomplete="off">
+
+  <label for="key">Key <span style="font-weight:400">(the routine's key — hidden on the card until you reveal it)</span></label>
+  <input id="key" type="text" placeholder="paste the key" autocomplete="off">
+
+  <button id="save">Save</button>
+  <button id="test">Send this tab to test</button>
+  <div id="status"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>
